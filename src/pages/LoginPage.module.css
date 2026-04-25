@@ -318,3 +318,274 @@ a.linkBtn {
   font-size: 0.88rem;
   color: var(--text-muted);
 }
+
+.adminShell {
+  grid-template-columns: 1fr;
+  max-width: 1240px;
+}
+
+.adminPanel {
+  align-items: center;
+  padding-block: 1.1rem;
+  position: relative;
+}
+
+.adminTopbar {
+  max-width: none;
+  width: 100%;
+  padding: 1.15rem 1.3rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.adminSignOut {
+  margin-top: 0;
+  width: auto;
+  min-width: 120px;
+  padding-inline: 1rem;
+}
+
+.adminCenterWrap {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.adminHeaderCard {
+  max-width: none;
+  margin-bottom: 0.75rem;
+  padding: 1.15rem 1.25rem 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.adminSignOutInline {
+  flex-shrink: 0;
+}
+
+.adminGrid {
+  width: 100%;
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+}
+
+.adminCard {
+  max-width: none;
+  max-height: calc(100vh - 220px);
+  overflow: auto;
+  padding: 1rem 1.1rem 0.95rem;
+  scrollbar-gutter: stable;
+}
+
+.adminScheduleList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.adminScheduleRow {
+  border: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 0.65rem;
+  padding: 0.5rem 0.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.adminScheduleTimes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(110px, 130px));
+  gap: 0.45rem;
+}
+
+.adminQuadraList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-height: none;
+  overflow: auto;
+  padding-right: 0.1rem;
+}
+
+.adminQuadraItem {
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.8rem;
+  padding: 0.7rem 0.8rem;
+  background: rgba(255, 255, 255, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.adminQuadraHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.adminBadge {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(232, 165, 75, 0.35);
+  background: rgba(232, 165, 75, 0.14);
+  color: #f6d8a5;
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.adminSchedulePreview {
+  margin: 0.2rem 0 0;
+  padding-left: 1rem;
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.adminActions {
+  display: flex;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.adminActionBtn {
+  width: auto;
+  min-width: 140px;
+  margin-top: 0;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.88rem;
+}
+
+.adminActionBtnGhost {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border-subtle);
+  box-shadow: none;
+}
+
+.adminActionBtnGhost:hover {
+  transform: translateY(-1px);
+  border-color: rgba(232, 165, 75, 0.35);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: none;
+}
+
+.userHomeShell {
+  grid-template-columns: 1fr;
+  max-width: 1240px;
+}
+
+.userHomePanel {
+  align-items: flex-start;
+  padding-block: 1.1rem;
+}
+
+.userHomeWrap {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.userHomeHeader {
+  max-width: none;
+  margin-bottom: 0.75rem;
+  padding: 1.15rem 1.25rem 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.companyGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.companyCard {
+  max-width: none;
+  padding: 1rem 1.1rem 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.companyCardSelected {
+  border-color: rgba(232, 165, 75, 0.45);
+  box-shadow:
+    0 24px 48px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 0 0 2px rgba(232, 165, 75, 0.18);
+}
+
+.companyTypes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.companyActionBtn {
+  margin-top: auto;
+  width: 100%;
+  font-size: 0.9rem;
+  padding: 0.72rem 0.95rem;
+}
+
+.courtSvg {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  margin: 0 auto 0.2rem;
+  display: block;
+  fill: rgba(50, 120, 145, 0.2);
+  stroke: rgba(232, 165, 75, 0.72);
+  stroke-width: 2.2;
+}
+
+@media (max-width: 980px) {
+  .adminGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .companyGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .adminCard {
+    max-height: none;
+    overflow: visible;
+  }
+
+  .adminHeaderCard {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .userHomeHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .adminScheduleTimes {
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .companyGrid {
+    grid-template-columns: 1fr;
+  }
+}
